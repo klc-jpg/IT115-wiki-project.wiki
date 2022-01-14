@@ -1,0 +1,9 @@
+        Low-level languages are the foundation on which all other programming languages are built upon. It is written directly for the computer, is nearest to the hardware and is very close to actual machine instructions.  
+
+	What is often used to differentiate from high-level languages is that the programmer is required to handle memory management. While some today now consider C and C++ to be low-level languages because of this distinction, it’s actually more helpful to think of them as intermediaries between low and high-level languages. 
+
+	Using low-level languages and managing one’s own memory requires far more responsibility for each action. Any mistake could potentially be catastrophic, but the benefits are far greater efficiency and power consumption. For wearable devices or the Internet of Things, these can be the primary considerations. 
+
+	The two main types of low-level languages are machine code and assembly language. Machine code is directly understood by the computer and does not require translation or an interpreter, as it is written in its “native language’’, binary notation. Assembly language is the second generation and uses symbols and letters, as well as commands like move, add, sum and end, rather than binary code. 
+
+	Encoding, decoding and encryption are also current and crucial uses of low-level languages, but their main role continues to be the direct operation and handling of the entire hardware, instructions and architecture of a computer.   
