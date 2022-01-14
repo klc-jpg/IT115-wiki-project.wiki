@@ -1,1 +1,1 @@
-Welcome to High Level / Low Level Languages!
+Welcome to High Level / Low Level Languages Wiki!
