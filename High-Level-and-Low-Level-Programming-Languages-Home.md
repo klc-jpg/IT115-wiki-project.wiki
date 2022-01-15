@@ -1,10 +1,11 @@
 # Welcome to High Level / Low Level Languages Wiki!
 
+<p>
+Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder
+Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder
+Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder
+Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder
+</p>
 
-Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder
-Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder
-Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder
-Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder
+<a href="https://github.com/klc-jpg/IT_115/wiki/Table-of-Contents">Table of Contents</a>
 
-## Table of Contents
-<a href="https://github.com/klc-jpg/IT_115/wiki/Low-Level-Languages"> ### 1. Low Level Languages<a>
