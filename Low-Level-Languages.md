@@ -13,3 +13,9 @@
 <p>
    Encoding, decoding and encryption are also current and crucial uses of low-level languages, but their main role continues to be the direct operation and handling of the entire hardware, instructions and architecture of a computer.
 </p>  
+
+<p>
+<a href = "https://www.coursereport.com/blog/a-guide-to-low-level-programming-for-beginners"></a>
+<a href = "https://technologyforlearners.com/spotlight-on-high-low-level-languages/"></a> 
+<a href = "https://www.educba.com/high-level-languages-vs-low-level-languages/"></a>
+</p>
