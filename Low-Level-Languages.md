@@ -1,5 +1,5 @@
 <p>
-   Low-level languages are the foundation on which all other programming languages are built upon. It is written directly for the computer, is nearest to the hardware and is very close to actual machine instructions.
+   Low-level languages are the foundation on which all other programming languages are built upon. They're written directly for the computer, are nearest to the hardware and are very close to actual machine instructions.
 </p>  
 <p>
    What is often used to differentiate from high-level languages is that the programmer is required to handle memory management. While some today now consider C and C++ to be low-level languages because of this distinction, it’s actually more helpful to think of them as intermediaries between low and high-level languages.
