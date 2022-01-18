@@ -9,7 +9,7 @@ As computer technology developed, so did a need for languages that were easier t
 </p>
 
 <p>
-Enter the third generation of programming languages, known as high-level. These languages bridge the communication gap between humans and computers. And as a result of their approachability, code can be written in a shorter amount of time and is <a href="https://technologyforlearners.com/spotlight-on-high-low-level-languages/">relatively easy to debug. 
+Enter the third generation of programming languages. These languages bridge the communication gap between humans and computers. And as a result of their approachability, code can be written in a shorter amount of time and is <a href="https://technologyforlearners.com/spotlight-on-high-low-level-languages/">relatively easy to debug. 
 </P>
 
 <p>
