@@ -1,4 +1,4 @@
-<p>
+<p>By Lars Swenson<p>
    Low-level languages are the foundation which all other programming languages are built upon. They're written directly for the computer, are nearest to the hardware and are very close to actual machine instructions.
 </p>  
 <p>
