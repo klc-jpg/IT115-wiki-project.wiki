@@ -1,4 +1,4 @@
-# Welcome to High Level / Low Level Languages Wiki!
+# Welcome to High-Level and Low-Level Languages Wiki!
 
 <p>
 Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder Lorem ipsum blah blah placeholder
