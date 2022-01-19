@@ -1,3 +1,6 @@
+# What Is a High Level Programming Language?<br>
+By: Kelly Chapman
+
 ## Overview
 
 <p>
