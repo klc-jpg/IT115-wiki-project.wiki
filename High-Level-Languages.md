@@ -22,14 +22,12 @@ to the computer in a low-level language the computer can understand.
 
 ### Compilers
 
-XXimageXX
 <p>
 <a href="https://technologyforlearners.com/spotlight-on-high-low-level-languages">Compilers</a> work by compiling high-level source code one time for translation into machine code. This code can then be re-used by the computer, which results in an execution time that’s faster than an interpreter. 
 </p>
 
 ### Interpreters
 
-XXimageXX
 <p>
 <a href="https://technologyforlearners.com/spotlight-on-high-low-level-languages">Interpreters</a>  work by interpreting code of a high-level language, which is then translated line by line into a low-level language. Comparatively speaking, the interpreter can analyze the high-level source code faster, but then overall execution time is slower than that of a compiler. Some of the programming languages that use an interpreter include JavaScript, Python and Ruby.
 </p>
